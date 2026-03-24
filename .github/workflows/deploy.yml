@@ -31,3 +31,4 @@ jobs:
           runtime: python312          
           entry_point: hello_http
           region: us-central1
+          ingress_settings: ALLOW_ALL
